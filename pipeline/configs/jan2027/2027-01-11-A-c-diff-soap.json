@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-11-A-c-diff-soap",
+ "date": "2027-01-11",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX INFECTION",
+ "keys": [
+  "spores",
+  "soap",
+  "bleach",
+  "gown",
+  "gloves",
+  "alcohol"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "You cleaned your hands perfectly. And you still carried C diff out of the room.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "CLEAN HANDS",
+      "green"
+     ],
+     [
+      "STILL C. DIFF",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "How? I used the hand sanitizer.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "HAND",
+      "white"
+     ],
+     [
+      "SANITIZER?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's the problem. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Leaving the room of a client with C. diff. Clean your hands with?",
+    "opts": [
+     "Alcohol hand rub",
+     "Soap and water",
+     "Gloves only, no washing",
+     "Sanitizer twice"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Soap and water. Alcohol doesn't kill C diff spores.",
+   "vis": {
+    "k": "reveal",
+    "why": "Spores: soap + water"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So the soap kills them?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SOAP",
+      "white"
+     ],
+     [
+      "KILLS THEM?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Mostly the rubbing and rinsing wash them off. NCLEX C diff, three rules.",
+   "vis": {
+    "k": "row",
+    "title": "C. DIFF RULES",
+    "label": "Soap and water",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Contact precautions, with gown and gloves.",
+   "vis": {
+    "k": "row",
+    "title": "C. DIFF RULES",
+    "label": "Gown and gloves",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And clean the room with a bleach-based product.",
+   "vis": {
+    "k": "row",
+    "title": "C. DIFF RULES",
+    "label": "Bleach-based cleaner",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And the stethoscope?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MY",
+      "white"
+     ],
+     [
+      "STETHOSCOPE?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Keep dedicated equipment in that room.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "DEDICATED",
+      "yellow"
+     ],
+     [
+      "EQUIPMENT",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "C. diff: Soap, Not Sanitizer #NCLEX",
+  "takeaway": "C. difficile spores are not killed by alcohol hand rub: wash with soap and water. Use contact precautions (gown and gloves), clean with a bleach-based (sporicidal) product, and keep dedicated equipment in the room.",
+  "tags": [
+   "InfectionControl",
+   "NCLEXPrep"
+  ]
+ }
+}

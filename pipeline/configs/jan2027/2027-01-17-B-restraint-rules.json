@@ -1,0 +1,153 @@
+{
+ "id": "2027-01-17-B-restraint-rules",
+ "date": "2027-01-17",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX SAFETY",
+ "keys": [
+  "restraint",
+  "frame",
+  "quick-release",
+  "order",
+  "prn",
+  "fingers"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "You tie the restraint to the side rail. Then someone lowers the rail.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TIED TO",
+      "white"
+     ],
+     [
+      "THE SIDE RAIL",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What happens when the rail goes down?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "RAIL",
+      "white"
+     ],
+     [
+      "GOES DOWN?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It can pull on the client and injure them. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Where should a soft wrist restraint be secured?",
+    "opts": [
+     "To the side rail",
+     "Bed frame, quick-release knot",
+     "Under the mattress",
+     "Tight square knot on the rail"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "To the bed frame, with a quick-release knot.",
+   "vis": {
+    "k": "reveal",
+    "why": "Bed frame + quick release"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What are the other rules?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "OTHER",
+      "white"
+     ],
+     [
+      "RULES?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX restraints. Try the least restrictive option first.",
+   "vis": {
+    "k": "row",
+    "title": "RESTRAINT RULES",
+    "label": "Least restrictive first",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It needs a provider order, and never as needed.",
+   "vis": {
+    "k": "row",
+    "title": "RESTRAINT RULES",
+    "label": "Order, never PRN",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Two fingers should fit under it.",
+   "vis": {
+    "k": "row",
+    "title": "RESTRAINT RULES",
+    "label": "Two fingers fit",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Check the client often, and release and check skin and circulation at least every two hours, per policy.",
+   "vis": {
+    "k": "row",
+    "title": "RESTRAINT RULES",
+    "label": "Release, check",
+    "value": "q2h+",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Restraints: 4 Rules #NCLEX",
+  "takeaway": "Restraints: secure to the bed frame (not the side rail) with a quick-release knot, try the least restrictive option first, need a provider order (never PRN), two fingers should fit under, and release and check skin and circulation at least every 2 hours per policy.",
+  "tags": [
+   "Safety",
+   "NCLEXPrep"
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "id": "2027-01-19-B-parkland-formula",
+ "date": "2027-01-19",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "parkland",
+  "2,800",
+  "5,600",
+  "burn",
+  "half",
+  "16"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "70 kilograms, 20 percent burns. The first 8 hours trip students up.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "70 KG",
+      "white"
+     ],
+     [
+      "20% BURN",
+      "orange"
+     ]
+    ],
+    "sub": "first 8 hours?"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Can't we just run fluids fast and see?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "JUST",
+      "white"
+     ],
+     [
+      "RUN FAST?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "No. There's a formula: the NCLEX Parkland formula.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "PARKLAND",
+      "yellow"
+     ],
+     [
+      "FORMULA",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "4 milliliters, times kilograms, times percent burned. That's for 24 hours.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "4 \u00d7 KG \u00d7 %",
+      "yellow"
+     ]
+    ],
+    "sub": "lactated Ringer's, 24 hours"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Now pause. How much in the first 8 hours?",
+   "vis": {
+    "k": "quiz",
+    "q": "70 kg, 20% burns, Parkland formula. How much in the FIRST 8 hours?",
+    "opts": [
+     "1,400 mL",
+     "2,800 mL",
+     "5,600 mL",
+     "11,200 mL"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "2,800. The total is 5,600, and half goes in the first 8 hours.",
+   "vis": {
+    "k": "reveal",
+    "why": "Half of 5,600 = 2,800 mL"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And the other half?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "THE OTHER",
+      "white"
+     ],
+     [
+      "HALF?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Over the next 16 hours.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "FIRST 8 H",
+     "orange"
+    ],
+    "right": [
+     "NEXT 16 H",
+     "cyan"
+    ],
+    "side": "R",
+    "text": "Other half"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Eight hours from when they arrive?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FROM",
+      "white"
+     ],
+     [
+      "ARRIVAL?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's the trap. From the time of the burn, not arrival.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FROM THE BURN",
+      "red"
+     ]
+    ],
+    "sub": "not from arrival"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Parkland Burn Formula #NCLEX",
+  "takeaway": "Parkland formula: 4 mL x kg x %TBSA burned of lactated Ringer's over 24 hours. Half in the first 8 hours from the time of the burn (not arrival), the rest over the next 16. 70 kg, 20% = 5,600 mL; 2,800 mL in the first 8 hours. Adjust to urine output as ordered.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}

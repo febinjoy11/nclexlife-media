@@ -1,0 +1,154 @@
+{
+ "id": "2027-01-07-B-tpa-hold",
+ "date": "2027-01-07",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX NEURO",
+ "keys": [
+  "tpa",
+  "bleed",
+  "ct",
+  "185/110",
+  "bleeding",
+  "stroke"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "The tPA is ready. One finding means you stop and call.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "tPA READY",
+      "white"
+     ],
+     [
+      "ONE FINDING",
+      "red"
+     ]
+    ],
+    "sub": "means you stop"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Isn't faster always better in a stroke?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FASTER",
+      "yellow"
+     ],
+     [
+      "ALWAYS BETTER?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Faster, yes. But tPA dissolves clots, so a bleed makes it dangerous. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Suspected stroke. Which finding means HOLD the tPA and call the provider?",
+    "opts": [
+     "BP 160/90",
+     "Last known well 2 h ago",
+     "CT shows a brain bleed",
+     "Age 70"
+    ],
+    "ans": 2
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A brain bleed on CT. That's why CT comes before tPA.",
+   "vis": {
+    "k": "reveal",
+    "why": "Bleed on CT = no tPA"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What else stops it?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT ELSE",
+      "white"
+     ],
+     [
+      "STOPS IT?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX tPA red flags. Blood pressure above 185 over 110 that won't come down.",
+   "vis": {
+    "k": "row",
+    "title": "HOLD tPA IF",
+    "label": "BP stays above",
+    "value": "185/110",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Head injury or stroke in the last three months.",
+   "vis": {
+    "k": "row",
+    "title": "HOLD tPA IF",
+    "label": "Head injury, stroke",
+    "value": "3 months",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Active internal bleeding.",
+   "vis": {
+    "k": "row",
+    "title": "HOLD tPA IF",
+    "label": "Active bleeding",
+    "value": "",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And too much time. Usually more than four and a half hours since last known well.",
+   "vis": {
+    "k": "row",
+    "title": "HOLD tPA IF",
+    "label": "Last known well",
+    "value": "4.5+ h",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "tPA for Stroke: When to Hold It #NCLEX",
+  "takeaway": "Before tPA (alteplase) for stroke: a CT rules out bleeding. Hold and call for a brain bleed on CT, BP that stays above 185/110, head injury or stroke in the last 3 months, active internal bleeding, or usually more than 4.5 hours since last known well.",
+  "tags": [
+   "Neuro",
+   "NCLEXPrep"
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "2027-01-08-A-pulmonary-edema-first",
+ "date": "2027-01-08",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "upright",
+  "oxygen",
+  "diuretic",
+  "frothy",
+  "pulmonary",
+  "edema"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Pink, frothy sputum. You have seconds to make the right move.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "PINK FROTHY",
+      "pink"
+     ],
+     [
+      "SPUTUM",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Pink and frothy? What is that?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT IS",
+      "white"
+     ],
+     [
+      "THAT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Fluid flooding the lungs. Acute pulmonary edema. So pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Pink frothy sputum, crackles, SpO2 86%. FIRST action?",
+    "opts": [
+     "Give IV furosemide",
+     "Sit the client upright",
+     "Insert a urinary catheter",
+     "Draw blood cultures"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Sit them upright. High Fowler's, legs down if possible.",
+   "vis": {
+    "k": "reveal",
+    "why": "High Fowler's, legs down"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why not the diuretic first? That pulls the fluid.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY NOT",
+      "white"
+     ],
+     [
+      "LASIX FIRST?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Positioning is instant and needs no order. The diuretic takes time.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "INSTANT",
+      "green"
+     ]
+    ],
+    "sub": "no order needed"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX pulmonary edema. One, sit upright.",
+   "vis": {
+    "k": "row",
+    "title": "FIRST 3 MOVES",
+    "label": "Sit upright",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Two, give oxygen.",
+   "vis": {
+    "k": "row",
+    "title": "FIRST 3 MOVES",
+    "label": "Oxygen",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Three, the IV diuretic as ordered, then watch output and potassium.",
+   "vis": {
+    "k": "row",
+    "title": "FIRST 3 MOVES",
+    "label": "IV diuretic, as ordered",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Pulmonary Edema: First 3 Actions #NCLEX",
+  "takeaway": "Pink frothy sputum, crackles and low SpO2 suggest acute pulmonary edema. First: sit the client upright (high Fowler's), give oxygen, then the IV diuretic as ordered and monitor output and potassium.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}

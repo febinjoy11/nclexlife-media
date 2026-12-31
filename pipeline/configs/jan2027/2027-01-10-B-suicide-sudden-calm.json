@@ -1,0 +1,149 @@
+{
+ "id": "2027-01-10-B-suicide-sudden-calm",
+ "date": "2027-01-10",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX MENTAL HEALTH",
+ "keys": [
+  "calm",
+  "directly",
+  "away",
+  "ask",
+  "safe",
+  "report"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "He's suddenly calm and smiling. And that's exactly what worries you.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SUDDENLY",
+      "white"
+     ],
+     [
+      "CALM",
+      "cyan"
+     ]
+    ],
+    "sub": "why that worries a nurse"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Isn't calm a good sign? He's getting better.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "GETTING",
+      "white"
+     ],
+     [
+      "BETTER?",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Not always. Pause. Which statement needs follow-up right now?",
+   "vis": {
+    "k": "quiz",
+    "q": "A client with depression says... Which needs IMMEDIATE follow-up?",
+    "opts": [
+     "I'm sleeping better",
+     "I won't need my guitar now",
+     "I'm nervous about discharge",
+     "I miss my dog"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Saying he won't need his things. Giving belongings away is a red flag.",
+   "vis": {
+    "k": "reveal",
+    "why": "Giving away belongings = red flag"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So what do I say? Won't asking put the idea in his head?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WILL ASKING",
+      "white"
+     ],
+     [
+      "MAKE IT WORSE?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "No. Asking directly does not plant the idea. NCLEX suicide risk: ask clearly.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ASK",
+      "yellow"
+     ],
+     [
+      "DIRECTLY",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Then stay with him, keep him safe, and report it right away.",
+   "vis": {
+    "k": "row",
+    "title": "NEXT STEPS",
+    "label": "Stay, keep safe, report",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Watch closely as depression starts to lift, because energy comes back before mood.",
+   "vis": {
+    "k": "row",
+    "title": "NEXT STEPS",
+    "label": "Watch as mood lifts",
+    "value": "",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Suicide Risk: The Sudden-Calm Red Flag #NCLEX",
+  "takeaway": "A sudden calm, giving belongings away or saying \"I won't need it\" can signal suicide risk. Ask directly (asking does not plant the idea), stay with the client, keep them safe and report right away. Risk can rise as energy returns early in treatment. If you are struggling yourself, call or text 988 (US and Canada).",
+  "tags": [
+   "PsychNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

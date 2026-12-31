@@ -1,0 +1,191 @@
+{
+ "id": "2027-01-11-B-steroids-never-stop",
+ "date": "2027-01-11",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "prednisone",
+  "adrenal",
+  "taper",
+  "suddenly",
+  "infection",
+  "sugar"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "He feels great. So he plans to stop his prednisone tomorrow.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "STOPPING",
+      "white"
+     ],
+     [
+      "PREDNISONE",
+      "orange"
+     ]
+    ],
+    "sub": "tomorrow?"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "If he feels fine, why not?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY",
+      "white"
+     ],
+     [
+      "NOT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Pause. What's the danger?",
+   "vis": {
+    "k": "quiz",
+    "q": "A client on prednisone for months wants to stop it suddenly. Main danger?",
+    "opts": [
+     "Rebound acne",
+     "Adrenal crisis",
+     "High blood sugar",
+     "Weight gain"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Adrenal crisis. His body stopped making its own steroid. Taper it, never stop suddenly.",
+   "vis": {
+    "k": "reveal",
+    "why": "Never stop suddenly: taper"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Okay. What else do steroids do?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT ELSE?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX steroid side effects. High blood sugar.",
+   "vis": {
+    "k": "row",
+    "title": "STEROID EFFECTS",
+    "label": "High blood sugar",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Higher infection risk.",
+   "vis": {
+    "k": "row",
+    "title": "STEROID EFFECTS",
+    "label": "Infection risk",
+    "value": "",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Fluid retention and weight gain.",
+   "vis": {
+    "k": "row",
+    "title": "STEROID EFFECTS",
+    "label": "Fluid, weight gain",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Mood changes and trouble sleeping.",
+   "vis": {
+    "k": "row",
+    "title": "STEROID EFFECTS",
+    "label": "Mood, insomnia",
+    "value": "",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And bone loss.",
+   "vis": {
+    "k": "row",
+    "title": "STEROID EFFECTS",
+    "label": "Bone loss",
+    "value": "",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Any tip for taking it?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TIP?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Take it with food, usually in the morning.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WITH FOOD",
+      "green"
+     ],
+     [
+      "IN THE MORNING",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Steroids: 5 Side Effects, Never Stop Suddenly #NCLEX",
+  "takeaway": "Long-term prednisone: never stop suddenly (risk of adrenal crisis); taper as ordered. Side effects: high blood sugar, infection risk, fluid retention and weight gain, mood changes and insomnia, bone loss. Take with food, usually in the morning.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

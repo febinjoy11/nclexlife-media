@@ -1,0 +1,211 @@
+{
+ "id": "2027-01-18-B-myasthenic-vs-cholinergic",
+ "date": "2027-01-18",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX NEURO",
+ "keys": [
+  "cholinergic",
+  "myasthenic",
+  "atropine",
+  "airway",
+  "drooling",
+  "pupils"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Same disease, same weakness. Opposite causes. Mix them up and you make it worse.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SAME WEAKNESS",
+      "white"
+     ],
+     [
+      "OPPOSITE CAUSE",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "How can weakness have opposite causes?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "OPPOSITE",
+      "white"
+     ],
+     [
+      "CAUSES?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Too little medicine, or too much. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Myasthenia gravis on pyridostigmine: drooling, small pupils, cramps, twitching. Likely?",
+    "opts": [
+     "Myasthenic crisis",
+     "Cholinergic crisis",
+     "Stroke",
+     "Low potassium"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Cholinergic crisis. Too much medicine.",
+   "vis": {
+    "k": "reveal",
+    "why": "Too much medicine = cholinergic"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "How do I tell them apart fast?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TELL THEM",
+      "white"
+     ],
+     [
+      "APART?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX myasthenic versus cholinergic. Myasthenic means too little medicine.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "MYASTHENIC",
+     "cyan"
+    ],
+    "right": [
+     "CHOLINERGIC",
+     "orange"
+    ],
+    "side": "L",
+    "text": "Too little medicine"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Weakness gets worse.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "MYASTHENIC",
+     "cyan"
+    ],
+    "right": [
+     "CHOLINERGIC",
+     "orange"
+    ],
+    "side": "L",
+    "text": "Worsening weakness"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Cholinergic means too much. Drooling, tears, cramps, diarrhea, small pupils.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "MYASTHENIC",
+     "cyan"
+    ],
+    "right": [
+     "CHOLINERGIC",
+     "orange"
+    ],
+    "side": "R",
+    "text": "Drooling, cramps, small pupils"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Its antidote is atropine.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "MYASTHENIC",
+     "cyan"
+    ],
+    "right": [
+     "CHOLINERGIC",
+     "orange"
+    ],
+    "side": "R",
+    "text": "Antidote: atropine"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What do they have in common?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "IN",
+      "white"
+     ],
+     [
+      "COMMON?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Both can stop the breathing. Airway first.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BOTH",
+      "white"
+     ],
+     [
+      "AIRWAY FIRST",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Myasthenic vs Cholinergic Crisis #NCLEX",
+  "takeaway": "Myasthenia gravis: myasthenic crisis = too little medication, worsening weakness. Cholinergic crisis = too much (drooling, tearing, cramps, diarrhea, small pupils, twitching); antidote atropine. Both can cause respiratory failure: airway first.",
+  "tags": [
+   "Neuro",
+   "NCLEXPrep"
+  ]
+ }
+}

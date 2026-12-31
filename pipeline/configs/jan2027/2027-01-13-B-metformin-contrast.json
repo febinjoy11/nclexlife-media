@@ -1,0 +1,183 @@
+{
+ "id": "2027-01-13-B-metformin-contrast",
+ "date": "2027-01-13",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "metformin",
+  "contrast",
+  "kidney",
+  "lactic",
+  "acidosis",
+  "48"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "A routine CT scan. And one pill on his list turns risky with the contrast.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ROUTINE CT",
+      "white"
+     ],
+     [
+      "ONE PILL",
+      "red"
+     ]
+    ],
+    "sub": "risky with contrast"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Which one? He's only on metformin.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ONLY",
+      "white"
+     ],
+     [
+      "METFORMIN?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's the one. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "A client on metformin is scheduled for a CT with IV contrast. Nurse should?",
+    "opts": [
+     "Give an extra dose",
+     "Hold it, check kidney labs",
+     "Give it with the contrast",
+     "Stop it forever"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Hold it as ordered and check the kidney labs.",
+   "vis": {
+    "k": "reveal",
+    "why": "Hold metformin, check kidney labs"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why does contrast matter?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY",
+      "white"
+     ],
+     [
+      "CONTRAST?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Contrast can strain the kidneys. If they slow down, metformin builds up.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "CONTRAST",
+      "cyan"
+     ],
+     [
+      "\u2192 KIDNEYS",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And then what happens?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "THEN",
+      "white"
+     ],
+     [
+      "WHAT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A rare but dangerous problem: lactic acidosis.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LACTIC",
+      "red"
+     ],
+     [
+      "ACIDOSIS",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "So NCLEX metformin and contrast: hold it as ordered, often for 48 hours after.",
+   "vis": {
+    "k": "row",
+    "title": "METFORMIN + CONTRAST",
+    "label": "Hold as ordered",
+    "value": "often 48 h",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Then restart once kidney function is rechecked, per your facility's protocol.",
+   "vis": {
+    "k": "row",
+    "title": "METFORMIN + CONTRAST",
+    "label": "Restart after kidney labs",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Metformin: Hold Before Contrast #NCLEX",
+  "takeaway": "Metformin and iodinated IV contrast: hold metformin as ordered (especially with reduced kidney function), check kidney labs, and restart once kidney function is rechecked (often after 48 hours), because reduced kidney function lets metformin build up (rare risk of lactic acidosis). Follow facility protocol.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

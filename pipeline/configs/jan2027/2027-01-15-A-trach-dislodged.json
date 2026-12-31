@@ -1,0 +1,215 @@
+{
+ "id": "2027-01-15-A-trach-dislodged",
+ "date": "2027-01-15",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "trach",
+  "obturator",
+  "spare",
+  "tract",
+  "oxygenate",
+  "bedside"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "His trach just came out. What you grab next decides how this goes.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TRACH",
+      "white"
+     ],
+     [
+      "CAME OUT",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Grab what? I'd just panic.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "GRAB",
+      "white"
+     ],
+     [
+      "WHAT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "So prepare before it happens. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "What must always be at the bedside of a client with a tracheostomy?",
+    "opts": [
+     "Spare trach and obturator",
+     "Extra pillow",
+     "Tongue blade",
+     "Nasal cannula only"
+    ],
+    "ans": 0
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A spare trach and the obturator. Plus suction and a bag-valve mask.",
+   "vis": {
+    "k": "reveal",
+    "why": "Spare trach + obturator"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So I just put the new one back in?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "PUT IT",
+      "white"
+     ],
+     [
+      "BACK IN?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Depends on how new the trach is. NCLEX trach dislodgement.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "OLD TRACT",
+     "green"
+    ],
+    "right": [
+     "NEW TRACT",
+     "red"
+    ],
+    "side": "L",
+    "text": "Healed tract"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "If the tract is healed, a trained nurse may reinsert the spare using the obturator.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "OLD TRACT",
+     "green"
+    ],
+    "right": [
+     "NEW TRACT",
+     "red"
+    ],
+    "side": "L",
+    "text": "Reinsert spare with obturator"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "If it's new, usually under a week, call for help right away and oxygenate.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "OLD TRACT",
+     "green"
+    ],
+    "right": [
+     "NEW TRACT",
+     "red"
+    ],
+    "side": "R",
+    "text": "Call for help, oxygenate"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A fresh tract can close or misplace the tube.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "OLD TRACT",
+     "green"
+    ],
+    "right": [
+     "NEW TRACT",
+     "red"
+    ],
+    "side": "R",
+    "text": "Don't force it blindly"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Either way, I stay with him?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "STAY",
+      "yellow"
+     ],
+     [
+      "WITH HIM?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Always. Stay, call for help, and support his breathing.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "STAY",
+      "green"
+     ],
+     [
+      "CALL",
+      "yellow"
+     ],
+     [
+      "OXYGENATE",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Trach Dislodged: First Action #NCLEX",
+  "takeaway": "Keep a spare trach and obturator (plus suction and a bag-valve mask) at the bedside. If a trach comes out: with a healed tract a trained nurse may reinsert the spare using the obturator; with a new tract (usually under a week) call for help right away and oxygenate. Stay with the client. Follow facility policy.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}

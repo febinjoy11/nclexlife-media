@@ -1,0 +1,190 @@
+{
+ "id": "2027-01-08-B-small-vs-large-bowel-obstruction",
+ "date": "2027-01-08",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "large",
+  "small",
+  "distension",
+  "vomiting",
+  "npo",
+  "ng"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Two bowel obstructions. One makes you vomit early. One makes you swell.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "VOMIT EARLY",
+      "orange"
+     ],
+     [
+      "OR SWELL?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Wait, does it matter which one?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "DOES IT",
+      "white"
+     ],
+     [
+      "MATTER?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It's a classic NCLEX bowel obstruction question. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Which finding points to a LARGE bowel obstruction?",
+    "opts": [
+     "Early, frequent vomiting",
+     "Marked abdominal distension",
+     "Sudden upper belly cramps",
+     "Pain relieved by eating"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Marked distension. The large bowel has a lot of room to fill.",
+   "vis": {
+    "k": "reveal",
+    "why": "Large bowel = big distension"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So small bowel is the vomiting one?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SMALL BOWEL",
+      "orange"
+     ],
+     [
+      "= VOMITING?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Yes. Small bowel: early, heavy vomiting.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "SMALL",
+     "orange"
+    ],
+    "right": [
+     "LARGE",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Early, heavy vomiting"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Sudden, cramping pain.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "SMALL",
+     "orange"
+    ],
+    "right": [
+     "LARGE",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Sudden cramping"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Large bowel: slow onset, constipation, big distension. Vomiting comes late.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "SMALL",
+     "orange"
+    ],
+    "right": [
+     "LARGE",
+     "cyan"
+    ],
+    "side": "R",
+    "text": "Slow, constipated, distended"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And what does the nurse do for both?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FOR BOTH?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Nothing by mouth, and an NG tube to decompress, as ordered.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NPO",
+      "yellow"
+     ],
+     [
+      "+ NG TUBE",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Small vs Large Bowel Obstruction #NCLEX",
+  "takeaway": "Small bowel obstruction: early, heavy vomiting and sudden cramping. Large bowel obstruction: slower onset, constipation and marked distension, with late vomiting. Both: NPO and NG tube decompression as ordered.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}

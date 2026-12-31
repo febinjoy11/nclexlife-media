@@ -1,0 +1,187 @@
+{
+ "id": "2027-01-14-B-iv-potassium-never",
+ "date": "2027-01-14",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "potassium",
+  "push",
+  "undiluted",
+  "urine",
+  "10",
+  "never"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "One potassium order on this screen could stop a heart. Can you spot it?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ONE ORDER",
+      "white"
+     ],
+     [
+      "STOPS A HEART",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "They're all potassium. What's the difference?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ALL",
+      "white"
+     ],
+     [
+      "POTASSIUM?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "How it's given. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Which potassium order should the nurse question?",
+    "opts": [
+     "KCl 40 mEq by mouth",
+     "KCl 10 mEq IV push",
+     "KCl 10 mEq IV over 1 hour",
+     "Recheck K+ in 4 hours"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "IV push. Never push potassium.",
+   "vis": {
+    "k": "reveal",
+    "why": "Never IV push"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Okay. Any other never rules?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "OTHER",
+      "white"
+     ],
+     [
+      "NEVER RULES?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX IV potassium. Never push it.",
+   "vis": {
+    "k": "row",
+    "title": "IV POTASSIUM",
+    "label": "Never IV push",
+    "value": "",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Never give it undiluted.",
+   "vis": {
+    "k": "row",
+    "title": "IV POTASSIUM",
+    "label": "Never undiluted",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Never run it fast. Usually no more than 10 an hour through a peripheral line.",
+   "vis": {
+    "k": "row",
+    "title": "IV POTASSIUM",
+    "label": "Max rate, peripheral",
+    "value": "~10 mEq/h",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And never start it without urine output.",
+   "vis": {
+    "k": "row",
+    "title": "IV POTASSIUM",
+    "label": "Check urine first",
+    "value": "30+ mL/h",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why the urine?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY THE",
+      "white"
+     ],
+     [
+      "URINE?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "The kidneys clear potassium. No urine, and it builds up fast.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NO URINE",
+      "red"
+     ],
+     [
+      "= BUILDUP",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "IV Potassium: 4 Never-Dos #NCLEX",
+  "takeaway": "IV potassium: never IV push, never undiluted, never fast (usually no more than 10 mEq/hour through a peripheral line, per protocol), and check urine output first (about 30 mL/hour or more), since the kidneys clear potassium.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

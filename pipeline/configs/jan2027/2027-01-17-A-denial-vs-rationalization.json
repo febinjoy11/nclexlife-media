@@ -1,0 +1,210 @@
+{
+ "id": "2027-01-17-A-denial-vs-rationalization",
+ "date": "2027-01-17",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX MENTAL HEALTH",
+ "keys": [
+  "denial",
+  "rationalization",
+  "excuse",
+  "logical",
+  "but"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Two clients drink too much. Their excuses sound different, and NCLEX wants the name.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SAME DRINKING",
+      "white"
+     ],
+     [
+      "DIFFERENT EXCUSE",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "An excuse is an excuse, isn't it?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "AN EXCUSE",
+      "white"
+     ],
+     [
+      "IS AN EXCUSE?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Not on this test. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "\"I only drink because my job is so stressful.\" Which defense mechanism?",
+    "opts": [
+     "Denial",
+     "Rationalization",
+     "Projection",
+     "Displacement"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Rationalization. A reason that sounds logical, to justify it.",
+   "vis": {
+    "k": "reveal",
+    "why": "Logical-sounding excuse"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So what would denial sound like?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT IS",
+      "white"
+     ],
+     [
+      "DENIAL?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX denial versus rationalization. Denial refuses the problem exists.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DENIAL",
+     "cyan"
+    ],
+    "right": [
+     "RATIONALIZE",
+     "orange"
+    ],
+    "side": "L",
+    "text": "Refuses it exists"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "I don't have a drinking problem, after a second DUI.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DENIAL",
+     "cyan"
+    ],
+    "right": [
+     "RATIONALIZE",
+     "orange"
+    ],
+    "side": "L",
+    "text": "\"I don't have a problem\""
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Rationalization admits it, but explains it away.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DENIAL",
+     "cyan"
+    ],
+    "right": [
+     "RATIONALIZE",
+     "orange"
+    ],
+    "side": "R",
+    "text": "Admits it, explains it away"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "I drink because of my job.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DENIAL",
+     "cyan"
+    ],
+    "right": [
+     "RATIONALIZE",
+     "orange"
+    ],
+    "side": "R",
+    "text": "\"It's because of my job\""
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Any trick to remember?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TRICK?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Denial says no. Rationalization says yes, but.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NO",
+      "cyan"
+     ],
+     [
+      "VS",
+      "white"
+     ],
+     [
+      "YES, BUT",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Denial vs Rationalization #NCLEX",
+  "takeaway": "Denial refuses that a problem exists (\"I don't have a drinking problem\" after a second DUI). Rationalization admits it but gives a logical-sounding excuse (\"I only drink because my job is stressful\"). Denial says no; rationalization says yes, but.",
+  "tags": [
+   "PsychNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

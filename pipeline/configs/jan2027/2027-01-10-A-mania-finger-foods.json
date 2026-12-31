@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-10-A-mania-finger-foods",
+ "date": "2027-01-10",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX MENTAL HEALTH",
+ "keys": [
+  "finger",
+  "foods",
+  "mania",
+  "calorie",
+  "protein",
+  "quiet"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "She hasn't eaten in two days. And she won't sit down for a meal.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "2 DAYS",
+      "red"
+     ],
+     [
+      "NO FOOD",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So we make her sit until she eats?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MAKE HER",
+      "white"
+     ],
+     [
+      "SIT?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's the trap in this NCLEX mania question. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "A client in acute mania paces and won't sit for meals. Best option?",
+    "opts": [
+     "Insist on 30 min at table",
+     "Offer sandwiches to carry",
+     "Skip meals until calm",
+     "Eat in the busy dining room"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Finger foods she can eat on the move.",
+   "vis": {
+    "k": "reveal",
+    "why": "Finger foods on the go"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What kind of finger foods?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT",
+      "white"
+     ],
+     [
+      "KIND?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "High calorie, high protein. Sandwiches, cheese, fruit, and plenty of fluids.",
+   "vis": {
+    "k": "row",
+    "title": "MANIA CARE",
+    "label": "High-calorie finger foods",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Keep the room quiet and low stimulation.",
+   "vis": {
+    "k": "row",
+    "title": "MANIA CARE",
+    "label": "Quiet, low stimulation",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Set calm, firm, consistent limits.",
+   "vis": {
+    "k": "row",
+    "title": "MANIA CARE",
+    "label": "Firm, consistent limits",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And no group games?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "GROUP",
+      "white"
+     ],
+     [
+      "GAMES?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Skip competitive games. Pick solo activities like walking or drawing.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SOLO",
+      "green"
+     ],
+     [
+      "NOT COMPETITIVE",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Mania: Finger Foods and Safety #NCLEX",
+  "takeaway": "Acute mania: offer high-calorie, high-protein finger foods and fluids she can eat on the move, keep the environment quiet and low-stimulation, set calm firm limits, and choose solo, non-competitive activities.",
+  "tags": [
+   "PsychNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

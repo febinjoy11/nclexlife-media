@@ -1,0 +1,142 @@
+{
+ "id": "2027-01-18-A-needlestick",
+ "date": "2027-01-18",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX SAFETY",
+ "keys": [
+  "needle",
+  "soap",
+  "report",
+  "hours",
+  "squeeze",
+  "evaluated"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "You just stuck yourself with a used needle. The next minute matters.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NEEDLESTICK",
+      "red"
+     ],
+     [
+      "NEXT MINUTE",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "My instinct is to squeeze it so it bleeds out.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SQUEEZE",
+      "white"
+     ],
+     [
+      "IT?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That instinct is wrong. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "You stick yourself with a used needle. FIRST?",
+    "opts": [
+     "Squeeze it to bleed",
+     "Wash with soap and water",
+     "Finish shift, then report",
+     "Pour bleach on it"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Wash it right away with soap and water. Don't squeeze or use bleach.",
+   "vis": {
+    "k": "reveal",
+    "why": "Soap + water, no squeezing"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Then I can finish my shift?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FINISH",
+      "white"
+     ],
+     [
+      "MY SHIFT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "No. NCLEX needlestick, three steps. Wash.",
+   "vis": {
+    "k": "row",
+    "title": "NEEDLESTICK",
+    "label": "Wash with soap + water",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Report it to your supervisor right away.",
+   "vis": {
+    "k": "row",
+    "title": "NEEDLESTICK",
+    "label": "Report right away",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And get evaluated quickly. Medicine to prevent HIV works best within hours.",
+   "vis": {
+    "k": "row",
+    "title": "NEEDLESTICK",
+    "label": "Get evaluated fast",
+    "value": "within hours",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Needlestick: First 3 Steps #NCLEX",
+  "takeaway": "Needlestick injury: wash right away with soap and water (no squeezing, no bleach), report to your supervisor immediately, and get evaluated quickly, since HIV post-exposure prophylaxis works best when started within hours (no later than 72 hours).",
+  "tags": [
+   "Safety",
+   "NCLEXPrep"
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "2027-01-12-A-abcs-vs-maslow",
+ "date": "2027-01-12",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX PRIORITY",
+ "keys": [
+  "airway",
+  "stridor",
+  "maslow",
+  "breathing",
+  "circulation",
+  "safety"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Four clients call at once. Pick wrong, and someone can't breathe.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "4 CLIENTS",
+      "white"
+     ],
+     [
+      "WHO FIRST?",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "I always go to whoever is in the most pain.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MOST",
+      "white"
+     ],
+     [
+      "PAIN?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Pain matters, but it's not first. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Who does the nurse see FIRST?",
+    "opts": [
+     "Anxious client before surgery",
+     "Client with new stridor",
+     "Pain 6 out of 10",
+     "Client asking about discharge"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "New stridor. That's the airway.",
+   "vis": {
+    "k": "reveal",
+    "why": "Airway first"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Then why do people talk about Maslow?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY",
+      "white"
+     ],
+     [
+      "MASLOW?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX priority uses Maslow's order. Physical needs beat safety, and safety beats feelings.",
+   "vis": {
+    "k": "row",
+    "title": "MASLOW ORDER",
+    "label": "Physical needs",
+    "value": "1st",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Safety next.",
+   "vis": {
+    "k": "row",
+    "title": "MASLOW ORDER",
+    "label": "Safety",
+    "value": "2nd",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Then love and belonging, then esteem.",
+   "vis": {
+    "k": "row",
+    "title": "MASLOW ORDER",
+    "label": "Love, then esteem",
+    "value": "3rd, 4th",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And A B C?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "AND",
+      "white"
+     ],
+     [
+      "A B C?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A B C ranks the physical needs. Airway, then breathing, then circulation.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "AIRWAY",
+      "red"
+     ],
+     [
+      "BREATHING",
+      "orange"
+     ],
+     [
+      "CIRCULATION",
+      "pink"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "ABCs vs Maslow: Who Do You See First? #NCLEX",
+  "takeaway": "Prioritization: Maslow says physical needs come first, then safety, then love and belonging, then esteem. Within physical needs, ABC: airway, breathing, circulation. New stridor is an airway problem, so that client is first.",
+  "tags": [
+   "Prioritization",
+   "NCLEXPrep"
+  ]
+ }
+}

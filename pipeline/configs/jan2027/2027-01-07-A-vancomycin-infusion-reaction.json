@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-07-A-vancomycin-infusion-reaction",
+ "date": "2027-01-07",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "vancomycin",
+  "fast",
+  "slower",
+  "epinephrine",
+  "anaphylaxis",
+  "stop"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Fifteen minutes into vancomycin, his face and neck turn bright red.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BRIGHT RED",
+      "red"
+     ],
+     [
+      "ON VANCOMYCIN",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "That's an allergy, right? Call a code?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ALLERGY?",
+      "orange"
+     ],
+     [
+      "CALL A CODE?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Not always. His airway is clear and he's talking. So pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Flushed face, neck and chest, itching, airway clear. 15 min into vancomycin. Likely cause?",
+    "opts": [
+     "True allergy",
+     "Infusing too fast",
+     "Kidney damage",
+     "Low trough level"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Infusing too fast. This is the vancomycin infusion reaction, once called red man syndrome.",
+   "vis": {
+    "k": "reveal",
+    "why": "Too fast = infusion reaction"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So what do I do? Just keep going?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "KEEP",
+      "white"
+     ],
+     [
+      "GOING?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "No. Stop the infusion.",
+   "vis": {
+    "k": "row",
+    "title": "INFUSION REACTION",
+    "label": "Stop the infusion",
+    "value": "",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Notify the provider. An antihistamine may be ordered.",
+   "vis": {
+    "k": "row",
+    "title": "INFUSION REACTION",
+    "label": "Notify, antihistamine",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It's usually restarted at a slower rate, often over two hours, as ordered.",
+   "vis": {
+    "k": "row",
+    "title": "INFUSION REACTION",
+    "label": "Restart slower",
+    "value": "~2 h",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Then how do I know when it IS anaphylaxis?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHEN IS IT",
+      "white"
+     ],
+     [
+      "ANAPHYLAXIS?",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Wheezing, throat swelling, or crashing blood pressure. That's anaphylaxis. Stop it and give epinephrine.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "INFUSION RXN",
+     "orange"
+    ],
+    "right": [
+     "ANAPHYLAXIS",
+     "red"
+    ],
+    "side": "R",
+    "text": "Wheeze, throat swelling, BP crash"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Vancomycin: Infusion Reaction vs Anaphylaxis #NCLEX",
+  "takeaway": "Flushing of the face, neck and chest with itching during vancomycin usually means it was infused too fast (vancomycin infusion reaction, formerly \"red man syndrome\"): stop, notify, antihistamine as ordered, restart at a slower rate as ordered (often over 2 hours). Wheezing, throat swelling or a BP crash = anaphylaxis.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

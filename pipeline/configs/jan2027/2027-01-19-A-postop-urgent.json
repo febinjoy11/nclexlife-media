@@ -1,0 +1,175 @@
+{
+ "id": "2027-01-19-A-postop-urgent",
+ "date": "2027-01-19",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "20",
+  "30",
+  "urine",
+  "evisceration",
+  "saline",
+  "report"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Day one after surgery. Four findings, and only one needs the provider now.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ONLY ONE",
+      "red"
+     ],
+     [
+      "NEEDS A CALL",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "A fever of 37.8 sounds like infection to me.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "37.8 \u00b0C?",
+      "orange"
+     ]
+    ],
+    "sub": "infection?"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Common on day one. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Day 1 after surgery. Which finding should the nurse report NOW?",
+    "opts": [
+     "Temp 37.8 \u00b0C",
+     "Incision pain 5 of 10",
+     "Urine 20 mL/h for 2 hours",
+     "Mild nausea"
+    ],
+    "ans": 2
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Urine output of 20 an hour. Less than 30 milliliters an hour is a warning sign.",
+   "vis": {
+    "k": "reveal",
+    "why": "Under 30 mL/h = report"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why is the pee the emergency?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY",
+      "white"
+     ],
+     [
+      "THE URINE?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It can mean low blood volume, bleeding, or failing kidneys.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LOW VOLUME",
+      "red"
+     ],
+     [
+      "BLEEDING?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Okay. What's the scariest one to see?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SCARIEST",
+      "red"
+     ],
+     [
+      "ONE?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "On NCLEX, it's evisceration. Organs coming through the incision.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "EVISCERATION",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Cover with sterile gauze soaked in saline.",
+   "vis": {
+    "k": "row",
+    "title": "EVISCERATION",
+    "label": "Sterile saline dressing",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Bend the knees, low Fowler's, and never push the organs back. Stay with the client and call the surgeon.",
+   "vis": {
+    "k": "row",
+    "title": "EVISCERATION",
+    "label": "Knees bent, stay, call",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Post-Op: Which Finding Is Urgent? #NCLEX",
+  "takeaway": "Day 1 after surgery, urine output under 30 mL/hour should be reported (possible low volume, bleeding or kidney problems). Evisceration: cover with sterile saline-soaked gauze, knees bent in low Fowler's, never push organs back, stay with the client and call the surgeon.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}

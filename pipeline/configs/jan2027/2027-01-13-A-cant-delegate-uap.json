@@ -1,0 +1,188 @@
+{
+ "id": "2027-01-13-A-cant-delegate-uap",
+ "date": "2027-01-13",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX DELEGATION",
+ "keys": [
+  "intake",
+  "output",
+  "assessment",
+  "teaching",
+  "evaluation",
+  "unstable",
+  "judgment"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Your UAP offers to help. Three of these four tasks will get your license in trouble.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "3 OF 4",
+      "red"
+     ],
+     [
+      "ARE A TRAP",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "They're all simple though. Why not?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ALL",
+      "white"
+     ],
+     [
+      "SIMPLE?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Because some need nursing judgment. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Which task can the RN give to the UAP?",
+    "opts": [
+     "Teach inhaler use",
+     "Assess a new admission",
+     "Measure intake and output",
+     "Evaluate pain after morphine"
+    ],
+    "ans": 2
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Measuring intake and output. It's routine and needs no judgment.",
+   "vis": {
+    "k": "reveal",
+    "why": "Routine, no judgment = UAP"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So what can I never hand off?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NEVER",
+      "red"
+     ],
+     [
+      "HAND OFF?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX delegation: four things stay with the RN. Assessment.",
+   "vis": {
+    "k": "row",
+    "title": "RN KEEPS",
+    "label": "Assessment",
+    "value": "",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Teaching.",
+   "vis": {
+    "k": "row",
+    "title": "RN KEEPS",
+    "label": "Teaching",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Evaluation.",
+   "vis": {
+    "k": "row",
+    "title": "RN KEEPS",
+    "label": "Evaluation",
+    "value": "",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And care of unstable clients.",
+   "vis": {
+    "k": "row",
+    "title": "RN KEEPS",
+    "label": "Unstable clients",
+    "value": "",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Is there an easy way to remember?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "EASY",
+      "white"
+     ],
+     [
+      "WAY?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "If it needs your judgment, it stays with you.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NEEDS JUDGMENT?",
+      "white"
+     ],
+     [
+      "RN KEEPS IT",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "4 Things You Can't Delegate to a UAP #NCLEX",
+  "takeaway": "The RN keeps assessment, teaching, evaluation and the care of unstable clients. Routine tasks with no judgment, like measuring intake and output, can go to the UAP.",
+  "tags": [
+   "Delegation",
+   "NCLEXPrep"
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "id": "2027-01-16-A-oxytocin-stop",
+ "date": "2027-01-16",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX MATERNITY",
+ "keys": [
+  "oxytocin",
+  "stop",
+  "late",
+  "side",
+  "contractions",
+  "five"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Six contractions in ten minutes, and the baby's heart rate is dipping late.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "6 IN 10",
+      "red"
+     ],
+     [
+      "LATE DIPS",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Labor's moving fast. That's good, right?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FAST",
+      "white"
+     ],
+     [
+      "= GOOD?",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Not on oxytocin. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Oxytocin running. 6 contractions in 10 minutes and late decelerations. FIRST?",
+    "opts": [
+     "Increase the rate",
+     "Stop the oxytocin",
+     "Check her temperature",
+     "Encourage pushing"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Stop the oxytocin.",
+   "vis": {
+    "k": "reveal",
+    "why": "Stop the oxytocin"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why are late dips so bad?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY ARE",
+      "white"
+     ],
+     [
+      "LATE DIPS BAD?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "They can mean the baby isn't getting enough oxygen between contractions.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LESS OXYGEN",
+      "red"
+     ],
+     [
+      "FOR BABY",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX oxytocin. After you stop it, turn her on her side.",
+   "vis": {
+    "k": "row",
+    "title": "AFTER STOPPING",
+    "label": "Side-lying",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Give an IV fluid bolus, as ordered.",
+   "vis": {
+    "k": "row",
+    "title": "AFTER STOPPING",
+    "label": "IV fluid bolus",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And notify the provider.",
+   "vis": {
+    "k": "row",
+    "title": "AFTER STOPPING",
+    "label": "Notify provider",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So what counts as too many?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "HOW MANY",
+      "white"
+     ],
+     [
+      "IS TOO MANY?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "More than five contractions in ten minutes, averaged over thirty minutes, is too many.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MORE THAN 5",
+      "red"
+     ],
+     [
+      "IN 10 MIN",
+      "white"
+     ]
+    ],
+    "sub": "= too many"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Oxytocin: When to Stop the Drip #NCLEX",
+  "takeaway": "On oxytocin, more than 5 contractions in 10 minutes averaged over 30 minutes (tachysystole) or late decelerations: stop the oxytocin, turn her on her side, give an IV fluid bolus as ordered and notify the provider. Late decelerations can mean reduced oxygen to the baby.",
+  "tags": [
+   "Maternity",
+   "NCLEXPrep"
+  ]
+ }
+}

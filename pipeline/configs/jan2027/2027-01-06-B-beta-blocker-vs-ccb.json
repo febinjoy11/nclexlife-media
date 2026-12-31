@@ -1,0 +1,191 @@
+{
+ "id": "2027-01-06-B-beta-blocker-vs-ccb",
+ "date": "2027-01-06",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "metoprolol",
+  "hold",
+  "52",
+  "grapefruit",
+  "pulse",
+  "apical"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Her heart rate is 52. Do you still give the metoprolol?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "HEART RATE 52",
+      "red"
+     ],
+     [
+      "GIVE IT?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "The blood pressure is fine though. 118 over 76.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BP 118/76",
+      "green"
+     ]
+    ],
+    "sub": "the student's argument"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Pause. What does the nurse do?",
+   "vis": {
+    "k": "quiz",
+    "q": "Metoprolol is due. Apical pulse 52, BP 118/76. Best action?",
+    "opts": [
+     "Give it, recheck later",
+     "Hold it, notify provider",
+     "Give half the dose",
+     "Give it with food"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Hold it and notify the provider. A typical hold point is a pulse under 60, unless the order says otherwise.",
+   "vis": {
+    "k": "reveal",
+    "why": "Pulse under 60 = hold, notify"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Okay, but what about calcium channel blockers? Same rule?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "CALCIUM CHANNEL",
+      "cyan"
+     ],
+     [
+      "BLOCKERS?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX beta blocker versus calcium channel blocker. Here's the split.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BETA BLOCKER",
+     "pink"
+    ],
+    "right": [
+     "CCB",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Ends in -lol"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Beta blockers: count the apical pulse for a full minute first.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BETA BLOCKER",
+     "pink"
+    ],
+    "right": [
+     "CCB",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Apical pulse, 1 full minute"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "They can also hide the warning signs of low blood sugar.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BETA BLOCKER",
+     "pink"
+    ],
+    "right": [
+     "CCB",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Can hide low sugar signs"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Diltiazem and verapamil slow the heart too, so check pulse and blood pressure.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BETA BLOCKER",
+     "pink"
+    ],
+    "right": [
+     "CCB",
+     "cyan"
+    ],
+    "side": "R",
+    "text": "Diltiazem, verapamil: check pulse + BP"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And no grapefruit juice with them.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BETA BLOCKER",
+     "pink"
+    ],
+    "right": [
+     "CCB",
+     "cyan"
+    ],
+    "side": "R",
+    "text": "No grapefruit juice"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Beta Blocker vs Calcium Channel Blocker: When to Hold #NCLEX",
+  "takeaway": "Metoprolol with an apical pulse of 52: hold and notify the provider (typical hold point under 60 unless the order says otherwise). Beta blockers can hide low blood sugar signs. Diltiazem and verapamil also slow the heart; avoid grapefruit juice.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

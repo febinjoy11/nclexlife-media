@@ -1,0 +1,165 @@
+{
+ "id": "2027-01-09-A-tet-spell",
+ "date": "2027-01-09",
+ "slot": "A",
+ "palette": "navy",
+ "chip": "NCLEX PEDS",
+ "keys": [
+  "knee-to-chest",
+  "tet",
+  "fallot",
+  "blue",
+  "squat",
+  "lungs"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "A toddler turns blue while crying. One position can fix it.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TURNING BLUE",
+      "cyan"
+     ],
+     [
+      "WHILE CRYING",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Blue? Shouldn't we lay him flat?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LAY HIM",
+      "white"
+     ],
+     [
+      "FLAT?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "He has tetralogy of Fallot. This is a tet spell. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Toddler with tetralogy of Fallot turns blue and breathless while crying. FIRST?",
+    "opts": [
+     "Lay flat, legs straight",
+     "Knee-to-chest position",
+     "High Fowler's position",
+     "Encourage more crying"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Knee-to-chest. It pushes more blood to the lungs.",
+   "vis": {
+    "k": "reveal",
+    "why": "Knee-to-chest"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Why does bending the knees help the lungs?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "KNEES",
+      "yellow"
+     ],
+     [
+      "\u2192 LUNGS?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "It raises resistance in the body's vessels, so less blood bypasses the lungs.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MORE BLOOD",
+      "green"
+     ],
+     [
+      "TO LUNGS",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Is that why older kids squat?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY KIDS",
+      "white"
+     ],
+     [
+      "SQUAT",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Exactly. NCLEX tet spell: knee-to-chest, keep the child calm, give oxygen as ordered.",
+   "vis": {
+    "k": "row",
+    "title": "TET SPELL",
+    "label": "Knee-to-chest, calm, O2",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And call the provider. Morphine may be ordered.",
+   "vis": {
+    "k": "row",
+    "title": "TET SPELL",
+    "label": "Call the provider",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Tet Spell: Knee-to-Chest #NCLEX",
+  "takeaway": "Tet spell (tetralogy of Fallot): place the child knee-to-chest to raise systemic resistance and push more blood to the lungs, keep the child calm, give oxygen and call the provider; morphine may be ordered. Older children squat for the same reason.",
+  "tags": [
+   "PedsNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

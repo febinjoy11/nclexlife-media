@@ -1,0 +1,207 @@
+{
+ "id": "2027-01-12-B-anaphylaxis-epi-first",
+ "date": "2027-01-12",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "epinephrine",
+  "epi",
+  "airway",
+  "benadryl",
+  "anaphylaxis"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "Her throat is closing. And students often grab the wrong drug first.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "THROAT CLOSING",
+      "red"
+     ],
+     [
+      "WRONG DRUG?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Wait. Isn't that a Benadryl thing?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BENADRYL?",
+      "cyan"
+     ]
+    ],
+    "sub": "the common pick"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's the trap. For NCLEX anaphylaxis, one drug always comes first.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NCLEX",
+      "white"
+     ],
+     [
+      "ANAPHYLAXIS",
+      "orange"
+     ]
+    ],
+    "sub": "one drug comes first"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "So pause. Which one do you give first?",
+   "vis": {
+    "k": "quiz",
+    "q": "Tight throat, wheezing, BP dropping after a bee sting. Give FIRST?",
+    "opts": [
+     "Diphenhydramine IV",
+     "Epinephrine IM",
+     "Methylprednisolone IV",
+     "Albuterol nebulizer"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Epinephrine. Into the outer thigh muscle.",
+   "vis": {
+    "k": "reveal",
+    "why": "Epinephrine IM, outer thigh"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "But why not the antihistamine?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHY NOT",
+      "white"
+     ],
+     [
+      "BENADRYL?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Benadryl only helps the hives and itching.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BENADRYL",
+     "cyan"
+    ],
+    "right": [
+     "EPI",
+     "green"
+    ],
+    "side": "L",
+    "text": "Hives, itching"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Epi opens the airway and raises the blood pressure.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "BENADRYL",
+     "cyan"
+    ],
+    "right": [
+     "EPI",
+     "green"
+    ],
+    "side": "R",
+    "text": "Opens airway, raises BP"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Okay. What comes next?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT COMES",
+      "white"
+     ],
+     [
+      "NEXT?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Call for help right away. If she's not better, repeat the epi in 5 to 15 minutes.",
+   "vis": {
+    "k": "row",
+    "title": "NEXT STEPS",
+    "label": "Help + repeat epi",
+    "value": "5\u201315 min",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Lay her flat with legs raised, or let her sit up if breathing is hard.",
+   "vis": {
+    "k": "row",
+    "title": "NEXT STEPS",
+    "label": "Legs up (sit up if breathless)",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And give oxygen and IV fluids.",
+   "vis": {
+    "k": "row",
+    "title": "NEXT STEPS",
+    "label": "Oxygen, IV fluids",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Anaphylaxis: Epinephrine Before Everything #NCLEX",
+  "takeaway": "Anaphylaxis (tight throat, wheezing, falling BP): epinephrine IM in the outer thigh comes first. Antihistamines only help hives and itching. Call for help right away; if no improvement, repeat epinephrine in 5-15 minutes. Lie flat with legs raised (or sit up if breathing is hard), give oxygen and IV fluids.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

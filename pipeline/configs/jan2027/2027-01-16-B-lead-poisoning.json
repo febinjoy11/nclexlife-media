@@ -1,0 +1,187 @@
+{
+ "id": "2027-01-16-B-lead-poisoning",
+ "date": "2027-01-16",
+ "slot": "B",
+ "palette": "teal",
+ "chip": "NCLEX PEDS",
+ "keys": [
+  "lead",
+  "paint",
+  "pica",
+  "constipation",
+  "blood",
+  "irritable"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "A cranky toddler with a tummy ache. The real clue is in the walls.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "THE CLUE",
+      "white"
+     ],
+     [
+      "IS IN THE WALLS",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "The walls? What do walls have to do with it?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "THE",
+      "white"
+     ],
+     [
+      "WALLS?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Old paint. Pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Toddler in a 1950s home, eats paint chips, irritable, constipated. Main concern?",
+    "opts": [
+     "Iron overdose",
+     "Lead poisoning",
+     "Appendicitis",
+     "Lactose intolerance"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Lead poisoning. Older homes can have lead paint and dust.",
+   "vis": {
+    "k": "reveal",
+    "why": "Old paint = lead risk"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What signs should I look for?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "WHAT",
+      "white"
+     ],
+     [
+      "SIGNS?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX lead poisoning. Irritability and tiredness.",
+   "vis": {
+    "k": "row",
+    "title": "LEAD SIGNS",
+    "label": "Irritable, tired",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Belly pain and constipation.",
+   "vis": {
+    "k": "row",
+    "title": "LEAD SIGNS",
+    "label": "Belly pain, constipation",
+    "value": "",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Eating non-food things, called pica.",
+   "vis": {
+    "k": "row",
+    "title": "LEAD SIGNS",
+    "label": "Pica",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And slowed development or learning.",
+   "vis": {
+    "k": "row",
+    "title": "LEAD SIGNS",
+    "label": "Slowed development",
+    "value": "",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "How do we know for sure?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "FOR",
+      "white"
+     ],
+     [
+      "SURE?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A blood lead test. And the home needs to be checked too.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BLOOD TEST",
+      "green"
+     ],
+     [
+      "+ CHECK HOME",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Lead Poisoning: 4 Signs #NCLEX",
+  "takeaway": "Lead poisoning in children: irritability and tiredness, belly pain and constipation, pica (eating non-food items) and slowed development. Older homes may have lead paint and dust. Confirm with a blood lead test and check the home.",
+  "tags": [
+   "PedsNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

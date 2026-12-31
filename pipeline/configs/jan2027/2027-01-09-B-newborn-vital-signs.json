@@ -1,0 +1,153 @@
+{
+ "id": "2027-01-09-B-newborn-vital-signs",
+ "date": "2027-01-09",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX PEDS",
+ "keys": [
+  "150",
+  "72",
+  "newborn",
+  "apnea",
+  "periodic",
+  "60"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "This newborn's numbers look scary. Only one is actually a problem.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "ONLY ONE",
+      "red"
+     ],
+     [
+      "IS A PROBLEM",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "A heart rate of 150 sounds way too fast.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "HR 150?",
+      "orange"
+     ]
+    ],
+    "sub": "too fast?"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "For a newborn, that's normal. NCLEX newborn vital signs.",
+   "vis": {
+    "k": "row",
+    "title": "NEWBORN NORMALS",
+    "label": "Heart rate",
+    "value": "110\u2013160",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Breathing, 30 to 60 a minute.",
+   "vis": {
+    "k": "row",
+    "title": "NEWBORN NORMALS",
+    "label": "Respirations",
+    "value": "30\u201360",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Temperature, 36.5 to 37.5 Celsius.",
+   "vis": {
+    "k": "row",
+    "title": "NEWBORN NORMALS",
+    "label": "Temperature",
+    "value": "36.5\u201337.5 \u00b0C",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Now pause. Which one do you report?",
+   "vis": {
+    "k": "quiz",
+    "q": "Which newborn finding should the nurse report?",
+    "opts": [
+     "Heart rate 150",
+     "Respirations 72",
+     "Temp 36.8 \u00b0C",
+     "5-second breathing pauses"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Respirations of 72. Over 60 is too fast.",
+   "vis": {
+    "k": "reveal",
+    "why": "Over 60 breaths = report"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "But the breathing pauses sound worse!",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "BREATHING",
+      "white"
+     ],
+     [
+      "PAUSES?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Short pauses are normal periodic breathing. A pause of 20 seconds or more, or any pause with color change or a slow heart rate, is apnea. Report that.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "20+ SECONDS",
+      "red"
+     ]
+    ],
+    "sub": "or blue / slow HR = apnea, report"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to someone testing soon. More free questions at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to someone testing soon",
+    "sub2": "free questions at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Newborn Vital Signs: Normal or Not? #NCLEX",
+  "takeaway": "Newborn normals: heart rate 110-160, respirations 30-60, temperature 36.5-37.5 \u00b0C. Respirations over 60 are tachypnea; report. Short pauses are normal periodic breathing, but a pause of 20 seconds or more, or any pause with color change or a slow heart rate, is apnea. Ranges vary slightly by source.",
+  "tags": [
+   "PedsNursing",
+   "NCLEXPrep"
+  ]
+ }
+}

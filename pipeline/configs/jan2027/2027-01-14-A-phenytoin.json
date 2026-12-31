@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-14-A-phenytoin",
+ "date": "2027-01-14",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX PHARM",
+ "keys": [
+  "phenytoin",
+  "nystagmus",
+  "26",
+  "gum",
+  "rash",
+  "saline"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "His phenytoin level is 26. And his eyes are giving it away.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LEVEL 26",
+      "red"
+     ],
+     [
+      "WATCH THE EYES",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Is 26 even high?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "IS 26",
+      "white"
+     ],
+     [
+      "HIGH?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "The usual range is 10 to 20. So pause.",
+   "vis": {
+    "k": "quiz",
+    "q": "Phenytoin level 26 mcg/mL. Which finding fits?",
+    "opts": [
+     "Nystagmus, unsteady gait",
+     "Hair loss",
+     "Low blood sugar",
+     "Fine hand tremor"
+    ],
+    "ans": 0
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Nystagmus and an unsteady gait. Classic phenytoin toxicity.",
+   "vis": {
+    "k": "reveal",
+    "why": "Nystagmus + ataxia = toxic"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "What should he watch for long-term?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "LONG",
+      "white"
+     ],
+     [
+      "TERM?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "NCLEX phenytoin. Gum overgrowth, so brush, floss, and see the dentist.",
+   "vis": {
+    "k": "row",
+    "title": "PHENYTOIN",
+    "label": "Gum overgrowth",
+    "value": "floss + dentist",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A new rash means call the provider right away. It can turn serious.",
+   "vis": {
+    "k": "row",
+    "title": "PHENYTOIN",
+    "label": "New rash",
+    "value": "call provider",
+    "c": "red"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And never stop it suddenly, or seizures can come back.",
+   "vis": {
+    "k": "row",
+    "title": "PHENYTOIN",
+    "label": "Never stop suddenly",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Anything special for IV?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "IV",
+      "cyan"
+     ],
+     [
+      "PHENYTOIN?",
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Give it slowly, mixed only with normal saline.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SLOW",
+      "yellow"
+     ],
+     [
+      "SALINE ONLY",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Phenytoin: Gums, Levels, Rash #NCLEX",
+  "takeaway": "Phenytoin: usual therapeutic range 10-20 mcg/mL. Toxicity: nystagmus, unsteady gait, slurred speech. Gum overgrowth (brush, floss, dentist), a new rash means call the provider right away, never stop suddenly. IV: give slowly, mixed only with normal saline.",
+  "tags": [
+   "Pharmacology",
+   "NCLEXPrep"
+  ]
+ }
+}

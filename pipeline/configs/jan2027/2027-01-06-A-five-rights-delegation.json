@@ -1,0 +1,212 @@
+{
+ "id": "2027-01-06-A-five-rights-delegation",
+ "date": "2027-01-06",
+ "slot": "A",
+ "palette": "purple",
+ "chip": "NCLEX DELEGATION",
+ "keys": [
+  "delegation",
+  "circumstance",
+  "unstable",
+  "stable",
+  "rights",
+  "right"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "You delegated a normal task. And it's still the wrong call.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "NORMAL TASK",
+      "white"
+     ],
+     [
+      "WRONG CALL",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "How can taking vital signs be wrong?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "VITAL SIGNS",
+      "cyan"
+     ],
+     [
+      "WRONG?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Because NCLEX delegation has five rights, and the task is only one of them.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "5 RIGHTS",
+      "yellow"
+     ]
+    ],
+    "sub": "of NCLEX delegation"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Right task.",
+   "vis": {
+    "k": "row",
+    "title": "5 RIGHTS",
+    "label": "Right task",
+    "value": "",
+    "c": "green"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Right circumstance.",
+   "vis": {
+    "k": "row",
+    "title": "5 RIGHTS",
+    "label": "Right circumstance",
+    "value": "",
+    "c": "orange"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Right person.",
+   "vis": {
+    "k": "row",
+    "title": "5 RIGHTS",
+    "label": "Right person",
+    "value": "",
+    "c": "cyan"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Right directions and communication.",
+   "vis": {
+    "k": "row",
+    "title": "5 RIGHTS",
+    "label": "Right directions",
+    "value": "",
+    "c": "pink"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "And right supervision and evaluation.",
+   "vis": {
+    "k": "row",
+    "title": "5 RIGHTS",
+    "label": "Right supervision",
+    "value": "",
+    "c": "yellow"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Now pause. Which right is broken here?",
+   "vis": {
+    "k": "quiz",
+    "q": "The RN asks the UAP to take vital signs on a client who just became unstable.",
+    "opts": [
+     "Right task",
+     "Right circumstance",
+     "Right person",
+     "Right supervision"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Right circumstance. Vital signs are fine to delegate, but not on an unstable client.",
+   "vis": {
+    "k": "reveal",
+    "why": "Unstable client = RN keeps it"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "So unstable always stays with the RN?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "UNSTABLE?",
+      "red"
+     ],
+     [
+      "RN KEEPS IT",
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Yes. Stable and predictable can be delegated. Unstable stays with you.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DELEGATE",
+     "green"
+    ],
+    "right": [
+     "RN KEEPS",
+     "red"
+    ],
+    "side": "L",
+    "text": "Stable, predictable"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Unstable, new or unpredictable, you keep.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "DELEGATE",
+     "green"
+    ],
+    "right": [
+     "RN KEEPS",
+     "red"
+    ],
+    "side": "R",
+    "text": "Unstable, unpredictable"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Send this to your study buddy. One NCLEX trick a day at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "SEND THIS",
+    "sub": "to your study buddy",
+    "sub2": "one NCLEX trick a day"
+   }
+  }
+ ],
+ "meta": {
+  "title": "The 5 Rights of Delegation #NCLEX",
+  "takeaway": "The 5 rights of delegation: right task, right circumstance, right person, right directions and communication, right supervision and evaluation. A delegable task on an unstable client breaks \"right circumstance.\"",
+  "tags": [
+   "Delegation",
+   "NCLEXPrep"
+  ]
+ }
+}

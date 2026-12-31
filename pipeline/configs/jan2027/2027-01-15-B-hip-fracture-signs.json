@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-15-B-hip-fracture-signs",
+ "date": "2027-01-15",
+ "slot": "B",
+ "palette": "plum",
+ "chip": "NCLEX MED-SURG",
+ "keys": [
+  "shorter",
+  "outward",
+  "inward",
+  "fracture",
+  "dislocation",
+  "hip"
+ ],
+ "lines": [
+  {
+   "spk": "N",
+   "say": "She fell at home. Look at her leg, and you'll know.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "SHE FELL",
+      "white"
+     ],
+     [
+      "LOOK AT",
+      "yellow"
+     ],
+     [
+      "THE LEG",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Know what? It's just bruised, right?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "JUST",
+      "white"
+     ],
+     [
+      "BRUISED?",
+      "cyan"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Pause. Which finding suggests a hip fracture?",
+   "vis": {
+    "k": "quiz",
+    "q": "An older adult fell. Which finding suggests a hip fracture?",
+    "opts": [
+     "Leg longer, turned inward",
+     "Leg shorter, turned outward",
+     "Bruised knee only",
+     "Swollen ankle"
+    ],
+    "ans": 1
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Shorter and turned outward. Plus groin or hip pain, and she can't bear weight.",
+   "vis": {
+    "k": "reveal",
+    "why": "Short + turned OUT"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "Wait, I learned short and turned IN.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "TURNED",
+      "white"
+     ],
+     [
+      "IN?",
+      "orange"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "That's a different NCLEX picture. Hip fracture versus a dislocated hip replacement.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "FRACTURE",
+     "orange"
+    ],
+    "right": [
+     "DISLOCATED",
+     "cyan"
+    ],
+    "side": "L",
+    "text": "Short, turned OUT"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "A posterior dislocation after a hip replacement looks short and turned in.",
+   "vis": {
+    "k": "vs",
+    "left": [
+     "FRACTURE",
+     "orange"
+    ],
+    "right": [
+     "DISLOCATED",
+     "cyan"
+    ],
+    "side": "R",
+    "text": "Short, turned IN"
+   }
+  },
+  {
+   "spk": "S",
+   "say": "And for the fracture, what's my move?",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "MY",
+      "white"
+     ],
+     [
+      "MOVE?",
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Keep her still, check pulses, color and feeling below the injury, and manage pain.",
+   "vis": {
+    "k": "big",
+    "t": [
+     [
+      "KEEP STILL",
+      "yellow"
+     ]
+    ],
+    "sub": "check pulses, color, sensation"
+   }
+  },
+  {
+   "spk": "N",
+   "say": "Tag the friend who'd miss this. Free practice at nclex dot life.",
+   "vis": {
+    "k": "end",
+    "t": "TAG A FRIEND",
+    "sub": "who'd miss this",
+    "sub2": "free practice at nclex.life"
+   }
+  }
+ ],
+ "meta": {
+  "title": "Hip Fracture: Short and Turned Out #NCLEX",
+  "takeaway": "Hip fracture after a fall: the leg is shortened and externally rotated (turned out), with groin or hip pain and inability to bear weight. A posterior dislocation after hip replacement looks shortened and internally rotated. Keep still, check neurovascular status, manage pain.",
+  "tags": [
+   "MedSurg",
+   "NCLEXPrep"
+  ]
+ }
+}
